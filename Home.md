@@ -1,0 +1,10 @@
+Welcome to the container-init wiki!
+
+* For containers running in Kubernetes (at least initially).
+* Unify common setup operations (templates, jks file creation).
+* Also can be used for readiness (support HTTP and other types of detection).
+* Used in a sidecar or within the container.
+
+The parallel to container-init is cloud-init. It is not trying to be Salt, Ansible, Puppet, or Chef.
+
+Considering using Go for this task so that containers stay light.
